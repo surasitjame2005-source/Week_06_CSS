@@ -1,0 +1,29 @@
+
+body {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh;           
+  margin: 0;               
+  background-color: #f0f0f0; 
+}
+
+.fancy-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.fancy-button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+.fancy-button:active {
+  transform: scale(0.98);
+}
